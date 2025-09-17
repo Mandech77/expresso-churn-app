@@ -3,8 +3,9 @@ import pandas as pd
 import joblib
 
 # ---- Load model and encoders ----
-model = joblib.load(r"C:\Users\Administrator\Desktop\Expresso churn\model.pkl")
-encoders = joblib.load(r"C:\Users\Administrator\Desktop\Expresso churn\encoders.pkl")
+model = joblib.load("model.pkl")
+encoders = joblib.load("encoders.pkl")
+
 
 # ---- App title ----
 st.title("📱 Expresso Churn Prediction")
